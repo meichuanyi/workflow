@@ -1,5 +1,17 @@
 # @workflow/world-testing
 
+## 5.0.0-beta.7
+
+### Patch Changes
+
+- [#2043](https://github.com/vercel/workflow/pull/2043) [`96e2d3c`](https://github.com/vercel/workflow/commit/96e2d3c56fe45dd1e753ee187e309897d3e2982f) Thanks [@TooTallNate](https://github.com/TooTallNate)! - Fix race condition in test server's flow invocation counter that caused intermittent failures in the inline-execution test suite (e.g. "sequential steps complete in a single flow invocation"). The counter is now incremented before awaiting the flow handler, so the count is observable as soon as the run transitions to completed.
+
+- Updated dependencies [[`dc0be50`](https://github.com/vercel/workflow/commit/dc0be50618bd6a465e3f9768ee7427d282aa1fd7), [`ad71b58`](https://github.com/vercel/workflow/commit/ad71b58bba65e739fbafee0440ffff48878e7e51), [`b124365`](https://github.com/vercel/workflow/commit/b124365e14b0c47a5c830c7009dd5bf0149d5a59)]:
+  - @workflow/core@5.0.0-beta.7
+  - @workflow/world@5.0.0-beta.4
+  - @workflow/cli@5.0.0-beta.7
+  - workflow@5.0.0-beta.7
+
 ## 5.0.0-beta.6
 
 ### Patch Changes
